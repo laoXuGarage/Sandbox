@@ -2,7 +2,7 @@
 
 - 版本：`v2.062`（前端 `2.0.62`）
 - 基线：`v2.061` / `aa62659`（P7.4 设置中心已验收）
-- 功能提交：`2443e7e`
+- 功能提交：`616c84d`（在 `2443e7e` 基础上补充当前发布版本的分类来源统计）
 - Tag：`v2.062`
 - 状态：施工完成，等待 ChatGPT 在线验收
 - 在线报告：https://github.com/laoXuHome/laoXuHome/tree/main/NodePoolME-P7.5
@@ -60,7 +60,7 @@ P7.5 已把 P1–P6.3.2 已经落库的数据汇总为一个只读观察面：
 
 1. 六池 KPI：原始节点池、健康池、观察池、候选池、优选池、淘汰节点。
 2. 六类优选结果：标准综合、GPT、YouTube、Telegram、GitHub、国外综合；每类同时显示 P5 实时 `preferred` 与 P6.1 最新快照数量，二者不一致时明确提示，不强行统一。
-3. 发布与快照：当前有效发布版本、发布时间、节点数、P6.1 快照、P6.2.2 最新批次。
+3. 发布与快照：当前有效发布版本、发布时间、节点数、**当前发布成员的标准/GPT/YouTube/Telegram/GitHub/国外综合分类来源计数**、P6.1 快照、P6.2.2 最新批次。
 4. 最近执行状态：节点拉取、基础健康、业务专项、七天质量评价、下载测速、智能竞争。
 5. 业务通过情况：五类业务 `qualified / pending / suspended / untested / unknown`。
 6. 质量等级分布：P4 当前 `pass / fail / unknown / 未评价`，并显示速度等级分布。
@@ -82,6 +82,7 @@ P7.5 已把 P1–P6.3.2 已经落库的数据汇总为一个只读观察面：
 | 淘汰节点 | `np5_state` | 六类最高状态为 `eliminated` 的节点数 |
 | 六类优选实时值 | `np5_state` | 每个分类 `state=preferred` 的当前节点数 |
 | 六类优选快照值 | `np6_versions.category_counts_json` | P6.1 最新版本快照中的分类计数 |
+| 当前发布分类来源 | `np631_nodes.categories_json` | 当前 `np631_state.current_version_id` 发布成员中，每个分类包含的节点数（一个节点可属于多个分类） |
 | 质量等级 | `np4_current` | 直接读取最近评价；未评价节点单列，不按 0 分处理 |
 | 业务通过 | `np3_state` | 按当前有效节点统计五类业务状态 |
 | 最近执行 | `np_fetch_batches`、`np2_checks`、`np3_checks`、`np4_current`、`speed_runs`、`np5_runs` | 各表最近一条真实执行记录 |
@@ -219,6 +220,7 @@ P7.5 已把 P1–P6.3.2 已经落库的数据汇总为一个只读观察面：
 
 ### 8.2 修改
 
+- `backend/insights/service.py`：总览补充当前发布版本按 `np631_nodes.categories_json` 的分类来源计数。
 - `backend/api/routes.py`：新增四个只读接口；旧 `/api/dashboard` 保留给 App 侧栏。
 - `frontend/src/views/Dashboard.vue`：整页替换为 P7.5 数据总览。
 - `frontend/src/main.js`：新增 `/history`、`/node/:node_id` 路由；`/dashboard` 元信息改为 P7.5。
@@ -247,7 +249,7 @@ P7.5 已把 P1–P6.3.2 已经落库的数据汇总为一个只读观察面：
   - 13 类决策来源、类型/类别/时间筛选、边界说明
   - 未登录 401
 - 全量：`python3 -m pytest -q`
-- 结果：`594 passed, 1 skipped`（180.45s）
+- 结果：`594 passed, 1 skipped`（181.12s，最终提交 `616c84d`）
 
 测试过程中发现并修正的真实问题：
 
@@ -260,7 +262,7 @@ P7.5 已把 P1–P6.3.2 已经落库的数据汇总为一个只读观察面：
 ### 9.2 前端构建
 
 - 命令：`npm run build`
-- 结果：`✓ built in 22.21s`
+- 结果：`✓ built in 22.55s`（最终提交 `616c84d`）
 - 构建包含 `Dashboard-kbOck4CE.js`、`DecisionHistoryP75-D5wxArLM.js`、`NodeDetailP75-BOvo3wZk.js`。
 - `backend/static/*` 仍由 `.gitignore` 忽略，不提交构建产物。
 
@@ -308,7 +310,7 @@ P7.5 已把 P1–P6.3.2 已经落库的数据汇总为一个只读观察面：
 
 | 项目 | 值 |
 | --- | --- |
-| 功能提交 | `2443e7e` |
+| 功能提交 | `616c84d`（`2443e7e` + 发布分类来源补充） |
 | Tag | `v2.062` |
 | 后端版本 | `2.062` |
 | 前端版本 | `2.0.62` |
@@ -316,7 +318,12 @@ P7.5 已把 P1–P6.3.2 已经落库的数据汇总为一个只读观察面：
 | Release | https://github.com/laoXuHome/NodePoolME/releases/tag/v2.062 |
 | 在线报告 | https://github.com/laoXuHome/laoXuHome/tree/main/NodePoolME-P7.5 |
 
-CI 与 amd64 离线包结果以 tag 工作流完成为准，完成后在验收回复中补充运行编号和产物大小。
+| CI main | `46228116075`，`success` |
+| CI tag | `46228123411`，`success` |
+| 离线包 | `nodepoolme-v2.062-offline-amd64.tar.gz`，88,775,509 bytes |
+| SHA256 | `82aa3f934829dd2dd7d79e5e26e2dcf4270d9663c2bbd83d061e56c1fdd1d69a` |
+
+tag 工作流自动构建并上传 linux/amd64 离线包、`sha256sums.txt` 和 `npup`；未生成其他架构。
 
 ## 十三、停止边界
 
