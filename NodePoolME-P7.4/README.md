@@ -5,6 +5,7 @@
 - 功能提交：`aa62659`
 - Tag：`v2.061`
 - 状态：施工完成，等待 ChatGPT 验收
+- 在线报告：https://github.com/laoXuHome/laoXuHome/tree/main/NodePoolME-P7.4
 - 边界：本批只处理 P7.4，未进入 P7.5 或 P8
 
 ## 一、结论
