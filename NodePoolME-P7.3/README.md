@@ -297,6 +297,7 @@ P7.3 专项覆盖：清单计数与只读原因、P1 保存回填、18 类非法
 - main CI：https://github.com/laoXuHome/NodePoolME/actions/runs/46220974153 ，成功，2m37s
 - tag CI：https://github.com/laoXuHome/NodePoolME/actions/runs/46220997325 ，成功，2m46s
 - Release：https://github.com/laoXuHome/NodePoolME/releases/tag/v2.060
+- 在线报告：https://github.com/laoXuHome/laoXuHome/tree/main/NodePoolME-P7.3
 - 离线包：`nodepoolme-v2.060-offline-amd64.tar.gz`，88,774,707 bytes，SHA256 `b0185cd8c3aca8506d681e5bb8a6735be8ef9dea6d291bdc6e6c8bcb18cde5e0`
 - 离线包仅构建 `linux/amd64`；Release 同时附 `sha256sums.txt` 与 `npup`。
 
