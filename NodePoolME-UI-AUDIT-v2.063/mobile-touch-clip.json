@@ -1,0 +1,631 @@
+{
+  "airports": {
+    "actions": [
+      {
+        "text": "拉取",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "过滤",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "历史",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "拉取",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "过滤",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "历史",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "拉取",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "过滤",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "历史",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      }
+    ],
+    "clips": []
+  },
+  "nodes": {
+    "actions": [],
+    "clips": []
+  },
+  "health": {
+    "actions": [
+      {
+        "text": "打开设置中心",
+        "w": 66,
+        "h": 16,
+        "cls": "el-button el-button--primary is-lin"
+      },
+      {
+        "text": "测试",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "测试",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "立即检测",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      }
+    ],
+    "clips": []
+  },
+  "business": {
+    "actions": [
+      {
+        "text": "打开设置中心",
+        "w": 66,
+        "h": 16,
+        "cls": "el-button el-button--primary is-lin"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 14,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 14,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 14,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 14,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 14,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "检测五项",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      }
+    ],
+    "clips": []
+  },
+  "quality": {
+    "actions": [
+      {
+        "text": "打开设置中心",
+        "w": 66,
+        "h": 16,
+        "cls": "el-button el-button--primary is-lin"
+      },
+      {
+        "text": "测速",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "重测",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "测速",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "重测",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "测速",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "重测",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "测速",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "重测",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "测速",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "重测",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "测速",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "重测",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "测速",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--primary el-but"
+      },
+      {
+        "text": "重测",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      }
+    ],
+    "clips": []
+  },
+  "competition": {
+    "actions": [
+      {
+        "text": "打开设置中心",
+        "w": 66,
+        "h": 16,
+        "cls": "el-button el-button--primary is-lin"
+      }
+    ],
+    "clips": []
+  },
+  "final": {
+    "actions": [],
+    "clips": []
+  },
+  "final-filter": {
+    "actions": [
+      {
+        "text": "命中明细",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--small is-disab"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "命中明细",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--small is-disab"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "命中明细",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--small is-disab"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "命中明细",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--small is-disab"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "命中明细",
+        "w": 54,
+        "h": 18,
+        "cls": "el-button el-button--small is-disab"
+      },
+      {
+        "text": "编辑",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--small is-link"
+      },
+      {
+        "text": "删除",
+        "w": 30,
+        "h": 18,
+        "cls": "el-button el-button--danger el-butt"
+      }
+    ],
+    "clips": []
+  },
+  "unified": {
+    "actions": [
+      {
+        "text": "Clash / Mihomo",
+        "w": 102,
+        "h": 27,
+        "cls": "active"
+      },
+      {
+        "text": "sing-box",
+        "w": 71,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "通用 Base64",
+        "w": 90,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "Loon",
+        "w": 55,
+        "h": 23,
+        "cls": ""
+      }
+    ],
+    "clips": []
+  },
+  "access": {
+    "actions": [
+      {
+        "text": "禁用",
+        "w": 26,
+        "h": 32,
+        "cls": "el-button el-button--warning el-but"
+      },
+      {
+        "text": "撤销",
+        "w": 26,
+        "h": 32,
+        "cls": "el-button el-button--danger el-butt"
+      },
+      {
+        "text": "禁用",
+        "w": 26,
+        "h": 32,
+        "cls": "el-button el-button--warning el-but"
+      },
+      {
+        "text": "撤销",
+        "w": 26,
+        "h": 32,
+        "cls": "el-button el-button--danger el-butt"
+      }
+    ],
+    "clips": []
+  },
+  "settings-center": {
+    "actions": [
+      {
+        "text": "机场接入 机场记录与关键词",
+        "w": 125,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "基础健康 P2 目标记录与只读参数",
+        "w": 145,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "检测标签 P1 节点标签",
+        "w": 105,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "业务专项 P3 目标记录与只读参数",
+        "w": 145,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "质量评价 P4 机场排除、测速动作与只读参数",
+        "w": 185,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "智能竞争 P5 运行与只读参数",
+        "w": 129,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "最终过滤 P6.2.1 规则",
+        "w": 102,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "统一订阅 P6.2.2 生成与只读名称",
+        "w": 142,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "订阅发布 P6.3.1 版本",
+        "w": 102,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "订阅访问 P6.3.2 Token",
+        "w": 108,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "系统维护 运行信息、备份与密码（只读/维护）",
+        "w": 191,
+        "h": 27,
+        "cls": ""
+      },
+      {
+        "text": "清空筛选",
+        "w": 44,
+        "h": 13,
+        "cls": ""
+      }
+    ],
+    "clips": []
+  }
+}

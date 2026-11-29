@@ -1,0 +1,4831 @@
+{
+  "pages": [
+    [
+      "01-login",
+      "/login",
+      "登录页",
+      "登录入口与品牌首屏"
+    ],
+    [
+      "02-dashboard",
+      "/dashboard",
+      "数据总览",
+      "智能筛选引擎 / 六类优选 / 发布快照"
+    ],
+    [
+      "03-history",
+      "/history",
+      "决策历史",
+      "全链路只读决策时间线"
+    ],
+    [
+      "04-node-detail",
+      "/node/1",
+      "节点详情",
+      "单节点身份、健康、质量、竞争与事件"
+    ],
+    [
+      "05-airports",
+      "/airports",
+      "机场接入",
+      "机场管理 / 拉取 / 过滤 / 日志"
+    ],
+    [
+      "06-nodes",
+      "/nodes",
+      "节点池（缓存池）",
+      "Legacy 节点缓存与测试筛选"
+    ],
+    [
+      "07-nodepool",
+      "/nodepool",
+      "三层节点池",
+      "原始 / 观察 / 健康三层"
+    ],
+    [
+      "08-health",
+      "/health",
+      "基础健康检测",
+      "目标管理与节点健康"
+    ],
+    [
+      "09-business",
+      "/business",
+      "业务专项检测",
+      "五类业务能力"
+    ],
+    [
+      "10-quality",
+      "/quality",
+      "质量评价与下载速度",
+      "七天质量与测速"
+    ],
+    [
+      "11-competition",
+      "/competition",
+      "智能节点竞争",
+      "六类竞争状态与历史"
+    ],
+    [
+      "12-final",
+      "/final",
+      "最终优选结果",
+      "P6.1 快照"
+    ],
+    [
+      "13-final-filter",
+      "/final-filter",
+      "最终关键词过滤",
+      "P6.2.1 过滤规则与预览"
+    ],
+    [
+      "14-unified-subscription",
+      "/unified-subscription",
+      "统一订阅生成",
+      "P6.2.2 四格式"
+    ],
+    [
+      "15-subscription-release",
+      "/subscription-release",
+      "订阅发布版本",
+      "P6.3.1 发布版本"
+    ],
+    [
+      "16-subscription-access",
+      "/subscription-access",
+      "客户端订阅获取",
+      "P6.3.2 Token 与访问"
+    ],
+    [
+      "17-groups",
+      "/groups",
+      "检测标签",
+      "节点标签管理"
+    ],
+    [
+      "18-settings-center",
+      "/settings-center",
+      "设置中心",
+      "八个配置模块"
+    ],
+    [
+      "19-settings",
+      "/settings",
+      "系统维护",
+      "运行信息 / 备份 / 密码"
+    ]
+  ],
+  "entries": [
+    {
+      "slug": "01-login",
+      "route": "/login",
+      "viewport": "desktop",
+      "state": "logged-out",
+      "full": "desktop/01-login/01-login-desktop-full.jpg",
+      "segments": [
+        "desktop/01-login/01-login-desktop-top.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1000,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 1,
+        "smallButtons": [],
+        "tableCellFontSizes": [],
+        "h1": [
+          "把散落的机场节点\n汇成一个可运营的资产池"
+        ],
+        "h2": [
+          "进入控制台"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1440,
+        "visibleTextLength": 396
+      }
+    },
+    {
+      "slug": "02-dashboard",
+      "route": "/dashboard",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/02-dashboard/02-dashboard-desktop-full.jpg",
+      "segments": [
+        "desktop/02-dashboard/02-dashboard-desktop-top.jpg",
+        "desktop/02-dashboard/02-dashboard-desktop-mid.jpg",
+        "desktop/02-dashboard/02-dashboard-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 3016,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 35,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "1D",
+            "h": 22,
+            "w": 34
+          },
+          {
+            "text": "7D",
+            "h": 22,
+            "w": 34
+          },
+          {
+            "text": "30D",
+            "h": 22,
+            "w": 40
+          },
+          {
+            "text": "发布页 →",
+            "h": 22,
+            "w": 47
+          },
+          {
+            "text": "全部决策 →",
+            "h": 22,
+            "w": 58
+          },
+          {
+            "text": "查看完整历史 →",
+            "h": 22,
+            "w": 80
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "智能筛选引擎 · 数据总览"
+        ],
+        "h2": [
+          "六类优选结果",
+          "发布与快照",
+          "最近执行状态",
+          "业务检测通过情况",
+          "质量等级",
+          "竞争状态",
+          "节点质量变化",
+          "竞争决策频率",
+          "最近决策",
+          "节点定位"
+        ],
+        "emptyHints": 1,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 3349
+      }
+    },
+    {
+      "slug": "03-history",
+      "route": "/history",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/03-history/03-history-desktop-full.jpg",
+      "segments": [
+        "desktop/03-history/03-history-desktop-top.jpg",
+        "desktop/03-history/03-history-desktop-mid.jpg",
+        "desktop/03-history/03-history-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 4595,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 7,
+            "cols": 0
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 7,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 64,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "全部类型",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "进入观察",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "观察晋级候选",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "候选晋级优选",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "替换优选",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "被新节点替换",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "降级观察",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "淘汰",
+            "h": 25,
+            "w": 38
+          },
+          {
+            "text": "恢复重新观察",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "优选跨版本保留",
+            "h": 25,
+            "w": 88
+          },
+          {
+            "text": "优选结果新增",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "优选结果移出",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "最终优选版本变化",
+            "h": 25,
+            "w": 98
+          }
+        ],
+        "tableCellFontSizes": [
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "h1": [
+          "决策历史",
+          "决策历史"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 4198
+      }
+    },
+    {
+      "slug": "04-node-detail",
+      "route": "/node/1",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/04-node-detail/04-node-detail-desktop-full.jpg",
+      "segments": [
+        "desktop/04-node-detail/04-node-detail-desktop-top.jpg",
+        "desktop/04-node-detail/04-node-detail-desktop-mid.jpg",
+        "desktop/04-node-detail/04-node-detail-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 2416,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 22,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "← 数据总览",
+            "h": 16,
+            "w": 58
+          },
+          {
+            "text": "决策历史 →",
+            "h": 16,
+            "w": 58
+          },
+          {
+            "text": "完整历史 →",
+            "h": 17,
+            "w": 65
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "节点详情",
+          "优选节点·香港-01"
+        ],
+        "h2": [
+          "六类竞争状态",
+          "基础健康检测",
+          "五类业务检测",
+          "最近七天质量",
+          "下载测速",
+          "最终优选与订阅",
+          "该节点相关决策",
+          "P1 节点事件"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 2521
+      }
+    },
+    {
+      "slug": "05-airports",
+      "route": "/airports",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/05-airports/05-airports-desktop-full.jpg",
+      "segments": [
+        "desktop/05-airports/05-airports-desktop-top.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1000,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1094,
+            "right": 1391,
+            "rows": 0,
+            "cols": 7
+          },
+          {
+            "width": 1094,
+            "right": 1391,
+            "rows": 3,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 36,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "立即拉取",
+            "h": 20,
+            "w": 62
+          },
+          {
+            "text": "过滤",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "历史",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "编辑",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "删除",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "立即拉取",
+            "h": 20,
+            "w": 62
+          },
+          {
+            "text": "过滤",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "历史",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "编辑",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "删除",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "立即拉取",
+            "h": 20,
+            "w": 62
+          },
+          {
+            "text": "过滤",
+            "h": 20,
+            "w": 34
+          },
+          {
+            "text": "历史",
+            "h": 20,
+            "w": 34
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "13px",
+          "13px",
+          "13px"
+        ],
+        "h1": [
+          "机场接入"
+        ],
+        "h2": [
+          "机场管理"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 593
+      }
+    },
+    {
+      "slug": "06-nodes",
+      "route": "/nodes",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/06-nodes/06-nodes-desktop-full.jpg",
+      "segments": [
+        "desktop/06-nodes/06-nodes-desktop-top.jpg",
+        "desktop/06-nodes/06-nodes-desktop-mid.jpg",
+        "desktop/06-nodes/06-nodes-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1514,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1084,
+            "right": 1381,
+            "rows": 0,
+            "cols": 11
+          },
+          {
+            "width": 1084,
+            "right": 1381,
+            "rows": 14,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 23,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px"
+        ],
+        "h1": [
+          "节点池"
+        ],
+        "h2": [
+          "缓存池"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 1973
+      }
+    },
+    {
+      "slug": "07-nodepool",
+      "route": "/nodepool",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/07-nodepool/07-nodepool-desktop-full.jpg",
+      "segments": [
+        "desktop/07-nodepool/07-nodepool-desktop-top.jpg",
+        "desktop/07-nodepool/07-nodepool-desktop-mid.jpg",
+        "desktop/07-nodepool/07-nodepool-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1549,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1064,
+            "right": 1371,
+            "rows": 0,
+            "cols": 8
+          },
+          {
+            "width": 1064,
+            "right": 1371,
+            "rows": 12,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 24,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "13px",
+          "13px"
+        ],
+        "h1": [
+          "三层节点池"
+        ],
+        "h2": [
+          "三层节点池"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 1727
+      }
+    },
+    {
+      "slug": "08-health",
+      "route": "/health",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/08-health/08-health-desktop-full.jpg",
+      "segments": [
+        "desktop/08-health/08-health-desktop-top.jpg",
+        "desktop/08-health/08-health-desktop-mid.jpg",
+        "desktop/08-health/08-health-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1815,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1100,
+            "right": 1405,
+            "rows": 0,
+            "cols": 9
+          },
+          {
+            "width": 1100,
+            "right": 1405,
+            "rows": 11,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 45,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "测试",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测试",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "13px"
+        ],
+        "h1": [
+          "基础健康"
+        ],
+        "h2": [
+          "基础健康检测"
+        ],
+        "emptyHints": 1,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 2160
+      }
+    },
+    {
+      "slug": "09-business",
+      "route": "/business",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/09-business/09-business-desktop-full.jpg",
+      "segments": [
+        "desktop/09-business/09-business-desktop-top.jpg",
+        "desktop/09-business/09-business-desktop-mid.jpg",
+        "desktop/09-business/09-business-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1565,
+          "scrollHeight": 2155,
+          "bodyWidth": 1565
+        },
+        "horizontalOverflow": true,
+        "overflowElements": [
+          {
+            "tag": "div",
+            "cls": "el-table--fit el-table--enable-row-transition el-table--small el-table el-table--layout-fixed is-scr",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "节点 GPT YouTube Telegram GitHub 国外综合 资格数 最近检测 操作 优选节点·香港-01 hk01.example:443 · 优选"
+          },
+          {
+            "tag": "div",
+            "cls": "el-table__inner-wrapper",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "节点 GPT YouTube Telegram GitHub 国外综合 资格数 最近检测 操作 优选节点·香港-01 hk01.example:443 · 优选"
+          },
+          {
+            "tag": "div",
+            "cls": "el-table__header-wrapper",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "节点 GPT YouTube Telegram GitHub 国外综合 资格数 最近检测 操作"
+          },
+          {
+            "tag": "table",
+            "cls": "el-table__header",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "节点 GPT YouTube Telegram GitHub 国外综合 资格数 最近检测 操作"
+          },
+          {
+            "tag": "colgroup",
+            "cls": "",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1359,
+            "right": 1477,
+            "width": 118,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1477,
+            "right": 1565,
+            "width": 88,
+            "text": ""
+          },
+          {
+            "tag": "thead",
+            "cls": "",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "节点 GPT YouTube Telegram GitHub 国外综合 资格数 最近检测 操作"
+          },
+          {
+            "tag": "tr",
+            "cls": "",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "节点 GPT YouTube Telegram GitHub 国外综合 资格数 最近检测 操作"
+          },
+          {
+            "tag": "th",
+            "cls": "el-table_5_column_43 is-leaf el-table__cell",
+            "left": 1359,
+            "right": 1477,
+            "width": 118,
+            "text": "最近检测"
+          },
+          {
+            "tag": "div",
+            "cls": "cell",
+            "left": 1359,
+            "right": 1477,
+            "width": 118,
+            "text": "最近检测"
+          },
+          {
+            "tag": "th",
+            "cls": "el-table_5_column_44 el-table-fixed-column--right is-first-column is-leaf el-table__cell",
+            "left": 1477,
+            "right": 1565,
+            "width": 88,
+            "text": "操作"
+          },
+          {
+            "tag": "div",
+            "cls": "cell",
+            "left": 1477,
+            "right": 1565,
+            "width": 88,
+            "text": "操作"
+          },
+          {
+            "tag": "div",
+            "cls": "el-table__body-wrapper",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "优选节点·香港-01 hk01.example:443 · 优选节点·香港-01 P2 健康 healthy 已获得资格 3 成 / 0 败 已获得资格 3 成"
+          },
+          {
+            "tag": "div",
+            "cls": "el-scrollbar",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "优选节点·香港-01 hk01.example:443 · 优选节点·香港-01 P2 健康 healthy 已获得资格 3 成 / 0 败 已获得资格 3 成"
+          },
+          {
+            "tag": "div",
+            "cls": "el-scrollbar__wrap el-scrollbar__wrap--hidden-default",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "优选节点·香港-01 hk01.example:443 · 优选节点·香港-01 P2 健康 healthy 已获得资格 3 成 / 0 败 已获得资格 3 成"
+          },
+          {
+            "tag": "div",
+            "cls": "el-scrollbar__view",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "优选节点·香港-01 hk01.example:443 · 优选节点·香港-01 P2 健康 healthy 已获得资格 3 成 / 0 败 已获得资格 3 成"
+          },
+          {
+            "tag": "table",
+            "cls": "el-table__body",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "优选节点·香港-01 hk01.example:443 · 优选节点·香港-01 P2 健康 healthy 已获得资格 3 成 / 0 败 已获得资格 3 成"
+          },
+          {
+            "tag": "colgroup",
+            "cls": "",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1359,
+            "right": 1477,
+            "width": 118,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1477,
+            "right": 1565,
+            "width": 88,
+            "text": ""
+          },
+          {
+            "tag": "tbody",
+            "cls": "",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "优选节点·香港-01 hk01.example:443 · 优选节点·香港-01 P2 健康 healthy 已获得资格 3 成 / 0 败 已获得资格 3 成"
+          },
+          {
+            "tag": "tr",
+            "cls": "el-table__row",
+            "left": 305,
+            "right": 1565,
+            "width": 1260,
+            "text": "优选节点·香港-01 hk01.example:443 · 优选节点·香港-01 P2 健康 healthy 已获得资格 3 成 / 0 败 已获得资格 3 成"
+          },
+          {
+            "tag": "td",
+            "cls": "el-table_5_column_43 el-table__cell",
+            "left": 1359,
+            "right": 1477,
+            "width": 118,
+            "text": "11-29 14:15"
+          },
+          {
+            "tag": "div",
+            "cls": "cell",
+            "left": 1359,
+            "right": 1477,
+            "width": 118,
+            "text": "11-29 14:15"
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1260,
+            "right": 1565,
+            "rows": 0,
+            "cols": 9
+          },
+          {
+            "width": 1260,
+            "right": 1565,
+            "rows": 11,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 48,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "13px"
+        ],
+        "h1": [
+          "业务专项检测"
+        ],
+        "h2": [
+          "业务专项检测"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 3412
+      }
+    },
+    {
+      "slug": "10-quality",
+      "route": "/quality",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/10-quality/10-quality-desktop-full.jpg",
+      "segments": [
+        "desktop/10-quality/10-quality-desktop-top.jpg",
+        "desktop/10-quality/10-quality-desktop-mid.jpg",
+        "desktop/10-quality/10-quality-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 2094,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1140,
+            "right": 1437,
+            "rows": 0,
+            "cols": 10
+          },
+          {
+            "width": 1140,
+            "right": 1437,
+            "rows": 12,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 69,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px"
+        ],
+        "h1": [
+          "质量评价与下载速度"
+        ],
+        "h2": [
+          "质量评价与下载速度"
+        ],
+        "emptyHints": 7,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 3650
+      }
+    },
+    {
+      "slug": "11-competition",
+      "route": "/competition",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/11-competition/11-competition-desktop-full.jpg",
+      "segments": [
+        "desktop/11-competition/11-competition-desktop-top.jpg",
+        "desktop/11-competition/11-competition-desktop-mid.jpg",
+        "desktop/11-competition/11-competition-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1913,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1084,
+            "right": 1381,
+            "rows": 0,
+            "cols": 9
+          },
+          {
+            "width": 1084,
+            "right": 1381,
+            "rows": 12,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 48,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "详情",
+            "h": 18,
+            "w": 30
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "13px"
+        ],
+        "h1": [
+          "智能节点竞争"
+        ],
+        "h2": [
+          "智能节点竞争"
+        ],
+        "emptyHints": 4,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 3082
+      }
+    },
+    {
+      "slug": "12-final",
+      "route": "/final",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/12-final/12-final-desktop-full.jpg",
+      "segments": [
+        "desktop/12-final/12-final-desktop-top.jpg",
+        "desktop/12-final/12-final-desktop-mid.jpg",
+        "desktop/12-final/12-final-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1652,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 4,
+        "tables": [
+          {
+            "width": 1056,
+            "right": 1367,
+            "rows": 0,
+            "cols": 7
+          },
+          {
+            "width": 1056,
+            "right": 1367,
+            "rows": 2,
+            "cols": 0
+          },
+          {
+            "width": 1056,
+            "right": 1367,
+            "rows": 0,
+            "cols": 8
+          },
+          {
+            "width": 1056,
+            "right": 1367,
+            "rows": 1,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 35,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "查看",
+            "h": 18,
+            "w": 30
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "13px",
+          "13px",
+          "13px"
+        ],
+        "h1": [
+          "最终优选结果"
+        ],
+        "h2": [
+          "最终优选结果"
+        ],
+        "emptyHints": 1,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 2092
+      }
+    },
+    {
+      "slug": "13-final-filter",
+      "route": "/final-filter",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/13-final-filter/13-final-filter-desktop-full.jpg",
+      "segments": [
+        "desktop/13-final-filter/13-final-filter-desktop-top.jpg",
+        "desktop/13-final-filter/13-final-filter-desktop-mid.jpg",
+        "desktop/13-final-filter/13-final-filter-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1679,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 53,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "最终关键词过滤"
+        ],
+        "h2": [],
+        "emptyHints": 2,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 1997
+      }
+    },
+    {
+      "slug": "14-unified-subscription",
+      "route": "/unified-subscription",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/14-unified-subscription/14-unified-subscription-desktop-full.jpg",
+      "segments": [
+        "desktop/14-unified-subscription/14-unified-subscription-desktop-top.jpg",
+        "desktop/14-unified-subscription/14-unified-subscription-desktop-mid.jpg",
+        "desktop/14-unified-subscription/14-unified-subscription-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1957,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 28,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "Clash / Mihomo",
+            "h": 27,
+            "w": 102
+          },
+          {
+            "text": "sing-box",
+            "h": 27,
+            "w": 71
+          },
+          {
+            "text": "通用 Base64",
+            "h": 27,
+            "w": 90
+          },
+          {
+            "text": "Loon",
+            "h": 27,
+            "w": 55
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "统一订阅生成"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 3195
+      }
+    },
+    {
+      "slug": "15-subscription-release",
+      "route": "/subscription-release",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/15-subscription-release/15-subscription-release-desktop-full.jpg",
+      "segments": [
+        "desktop/15-subscription-release/15-subscription-release-desktop-top.jpg",
+        "desktop/15-subscription-release/15-subscription-release-desktop-mid.jpg",
+        "desktop/15-subscription-release/15-subscription-release-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1559,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 21,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "订阅发布版本"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 2161
+      }
+    },
+    {
+      "slug": "16-subscription-access",
+      "route": "/subscription-access",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/16-subscription-access/16-subscription-access-desktop-full.jpg",
+      "segments": [
+        "desktop/16-subscription-access/16-subscription-access-desktop-top.jpg",
+        "desktop/16-subscription-access/16-subscription-access-desktop-mid.jpg",
+        "desktop/16-subscription-access/16-subscription-access-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1964,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 36,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "客户端订阅获取"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 2712
+      }
+    },
+    {
+      "slug": "17-groups",
+      "route": "/groups",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/17-groups/17-groups-desktop-full.jpg",
+      "segments": [
+        "desktop/17-groups/17-groups-desktop-top.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1000,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1052,
+            "right": 1365,
+            "rows": 0,
+            "cols": 6
+          },
+          {
+            "width": 1052,
+            "right": 1365,
+            "rows": 3,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 27,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删",
+            "h": 18,
+            "w": 18
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删",
+            "h": 18,
+            "w": 18
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删",
+            "h": 18,
+            "w": 18
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "13px",
+          "13px",
+          "13px",
+          "13px"
+        ],
+        "h1": [
+          "检测标签"
+        ],
+        "h2": [
+          "节点标签"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 657
+      }
+    },
+    {
+      "slug": "18-settings-center",
+      "route": "/settings-center",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/18-settings-center/18-settings-center-desktop-full.jpg",
+      "segments": [
+        "desktop/18-settings-center/18-settings-center-desktop-top.jpg",
+        "desktop/18-settings-center/18-settings-center-desktop-mid.jpg",
+        "desktop/18-settings-center/18-settings-center-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 3529,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "table",
+            "cls": "el-table__header",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": "配置项 模块 当前值 代码默认/种子默认 保存位置 写入 / 读取入口 生效 / 后续 状态 / 权威"
+          },
+          {
+            "tag": "colgroup",
+            "cls": "",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1207,
+            "right": 1457,
+            "width": 250,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1457,
+            "right": 1687,
+            "width": 230,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1687,
+            "right": 1823,
+            "width": 136,
+            "text": ""
+          },
+          {
+            "tag": "thead",
+            "cls": "",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": "配置项 模块 当前值 代码默认/种子默认 保存位置 写入 / 读取入口 生效 / 后续 状态 / 权威"
+          },
+          {
+            "tag": "tr",
+            "cls": "",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": "配置项 模块 当前值 代码默认/种子默认 保存位置 写入 / 读取入口 生效 / 后续 状态 / 权威"
+          },
+          {
+            "tag": "th",
+            "cls": "el-table_11_column_90 is-leaf el-table__cell",
+            "left": 1207,
+            "right": 1457,
+            "width": 250,
+            "text": "写入 / 读取入口"
+          },
+          {
+            "tag": "div",
+            "cls": "cell",
+            "left": 1207,
+            "right": 1457,
+            "width": 250,
+            "text": "写入 / 读取入口"
+          },
+          {
+            "tag": "th",
+            "cls": "el-table_11_column_91 is-leaf el-table__cell",
+            "left": 1457,
+            "right": 1687,
+            "width": 230,
+            "text": "生效 / 后续"
+          },
+          {
+            "tag": "div",
+            "cls": "cell",
+            "left": 1457,
+            "right": 1687,
+            "width": 230,
+            "text": "生效 / 后续"
+          },
+          {
+            "tag": "div",
+            "cls": "el-scrollbar__view",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": "全局并发上限 global_concurrency 标量键 全局运行与调度 10 当前实例 settings 值 10 settings 表 · key=glo"
+          },
+          {
+            "tag": "table",
+            "cls": "el-table__body",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": "全局并发上限 global_concurrency 标量键 全局运行与调度 10 当前实例 settings 值 10 settings 表 · key=glo"
+          },
+          {
+            "tag": "colgroup",
+            "cls": "",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1207,
+            "right": 1457,
+            "width": 250,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1457,
+            "right": 1687,
+            "width": 230,
+            "text": ""
+          },
+          {
+            "tag": "col",
+            "cls": "",
+            "left": 1687,
+            "right": 1823,
+            "width": 136,
+            "text": ""
+          },
+          {
+            "tag": "tbody",
+            "cls": "",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": "全局并发上限 global_concurrency 标量键 全局运行与调度 10 当前实例 settings 值 10 settings 表 · key=glo"
+          },
+          {
+            "tag": "tr",
+            "cls": "el-table__row",
+            "left": 319,
+            "right": 1823,
+            "width": 1504,
+            "text": "全局并发上限 global_concurrency 标量键 全局运行与调度 10 当前实例 settings 值 10 settings 表 · key=glo"
+          },
+          {
+            "tag": "td",
+            "cls": "el-table_11_column_90 el-table__cell",
+            "left": 1207,
+            "right": 1457,
+            "width": 250,
+            "text": "写：设置中心 /settings-center 读：P1 调度/检测链路"
+          },
+          {
+            "tag": "div",
+            "cls": "cell",
+            "left": 1207,
+            "right": 1457,
+            "width": 250,
+            "text": "写：设置中心 /settings-center 读：P1 调度/检测链路"
+          },
+          {
+            "tag": "div",
+            "cls": "stc-two-line",
+            "left": 1219,
+            "right": 1445,
+            "width": 226,
+            "text": "写：设置中心 /settings-center 读：P1 调度/检测链路"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "left": 1219,
+            "right": 1445,
+            "width": 226,
+            "text": "写：设置中心 /settings-center"
+          },
+          {
+            "tag": "span",
+            "cls": "",
+            "left": 1219,
+            "right": 1445,
+            "width": 226,
+            "text": "读：P1 调度/检测链路"
+          },
+          {
+            "tag": "td",
+            "cls": "el-table_11_column_91 el-table__cell",
+            "left": 1457,
+            "right": 1687,
+            "width": 230,
+            "text": "下一轮检测读取"
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 1504,
+            "right": 1823,
+            "rows": 0,
+            "cols": 8
+          },
+          {
+            "width": 1504,
+            "right": 1823,
+            "rows": 60,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 41,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          },
+          {
+            "text": "机场接入\n机场记录与关键词",
+            "h": 27,
+            "w": 127
+          },
+          {
+            "text": "基础健康\nP2 目标记录与只读参数",
+            "h": 27,
+            "w": 147
+          },
+          {
+            "text": "检测标签\nP1 节点标签",
+            "h": 27,
+            "w": 107
+          },
+          {
+            "text": "业务专项\nP3 目标记录与只读参数",
+            "h": 27,
+            "w": 147
+          },
+          {
+            "text": "质量评价\nP4 机场排除、测速动作与只读参数",
+            "h": 27,
+            "w": 187
+          },
+          {
+            "text": "智能竞争\nP5 运行与只读参数",
+            "h": 27,
+            "w": 131
+          },
+          {
+            "text": "最终过滤\nP6.2.1 规则",
+            "h": 27,
+            "w": 104
+          },
+          {
+            "text": "统一订阅\nP6.2.2 生成与只读名称",
+            "h": 27,
+            "w": 144
+          },
+          {
+            "text": "订阅发布\nP6.3.1 版本",
+            "h": 27,
+            "w": 104
+          },
+          {
+            "text": "订阅访问\nP6.3.2 Token",
+            "h": 27,
+            "w": 110
+          },
+          {
+            "text": "系统维护\n运行信息、备份与密码（只读/维护）",
+            "h": 27,
+            "w": 193
+          },
+          {
+            "text": "清空筛选",
+            "h": 13,
+            "w": 44
+          }
+        ],
+        "tableCellFontSizes": [
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px"
+        ],
+        "h1": [
+          "设置中心",
+          "配置管理"
+        ],
+        "h2": [
+          "八个模块",
+          "配置权威与生效链路",
+          "配置注册信息"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 16146
+      }
+    },
+    {
+      "slug": "19-settings",
+      "route": "/settings",
+      "viewport": "desktop",
+      "state": "normal-demo",
+      "full": "desktop/19-settings/19-settings-desktop-full.jpg",
+      "segments": [
+        "desktop/19-settings/19-settings-desktop-top.jpg",
+        "desktop/19-settings/19-settings-desktop-mid.jpg",
+        "desktop/19-settings/19-settings-desktop-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 1440,
+          "h": 1000
+        },
+        "doc": {
+          "scrollWidth": 1440,
+          "scrollHeight": 1193,
+          "bodyWidth": 1440
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 1,
+        "tables": [
+          {
+            "width": 585,
+            "right": 902,
+            "rows": 7,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 24,
+        "smallButtons": [
+          {
+            "text": "检测更新",
+            "h": 24,
+            "w": 79
+          },
+          {
+            "text": "退出",
+            "h": 25,
+            "w": 56
+          }
+        ],
+        "tableCellFontSizes": [
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "h1": [
+          "系统维护"
+        ],
+        "h2": [
+          "系统维护"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 1154,
+        "visibleTextLength": 854
+      }
+    },
+    {
+      "slug": "01-login",
+      "route": "/login",
+      "viewport": "mobile",
+      "state": "logged-out",
+      "full": "mobile/01-login/01-login-mobile-full.jpg",
+      "segments": [
+        "mobile/01-login/01-login-mobile-top.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 844,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 1,
+        "smallButtons": [],
+        "tableCellFontSizes": [],
+        "h1": [
+          "把散落的机场节点\n汇成一个可运营的资产池"
+        ],
+        "h2": [
+          "进入控制台"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 390,
+        "visibleTextLength": 299
+      }
+    },
+    {
+      "slug": "02-dashboard",
+      "route": "/dashboard",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/02-dashboard/02-dashboard-mobile-full.jpg",
+      "segments": [
+        "mobile/02-dashboard/02-dashboard-mobile-top.jpg",
+        "mobile/02-dashboard/02-dashboard-mobile-mid.jpg",
+        "mobile/02-dashboard/02-dashboard-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 5407,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          },
+          {
+            "tag": "div",
+            "cls": "p75-hero-glow",
+            "left": -78,
+            "right": 342,
+            "width": 420,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 34,
+        "smallButtons": [
+          {
+            "text": "1D",
+            "h": 22,
+            "w": 34
+          },
+          {
+            "text": "7D",
+            "h": 22,
+            "w": 34
+          },
+          {
+            "text": "30D",
+            "h": 22,
+            "w": 40
+          },
+          {
+            "text": "发布页 →",
+            "h": 22,
+            "w": 47
+          },
+          {
+            "text": "全部决策 →",
+            "h": 22,
+            "w": 58
+          },
+          {
+            "text": "查看完整历史 →",
+            "h": 22,
+            "w": 80
+          },
+          {
+            "text": "查询",
+            "h": 18,
+            "w": 54
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "智能筛选引擎 · 数据总览"
+        ],
+        "h2": [
+          "六类优选结果",
+          "发布与快照",
+          "最近执行状态",
+          "业务检测通过情况",
+          "质量等级",
+          "竞争状态",
+          "节点质量变化",
+          "竞争决策频率",
+          "最近决策",
+          "节点定位"
+        ],
+        "emptyHints": 1,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 3053
+      }
+    },
+    {
+      "slug": "03-history",
+      "route": "/history",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/03-history/03-history-mobile-full.jpg",
+      "segments": [
+        "mobile/03-history/03-history-mobile-top.jpg",
+        "mobile/03-history/03-history-mobile-mid.jpg",
+        "mobile/03-history/03-history-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 5409,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 390,
+            "right": 468,
+            "width": 78,
+            "text": "被新节点替换"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 473,
+            "right": 531,
+            "width": 58,
+            "text": "降级观察"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 536,
+            "right": 574,
+            "width": 38,
+            "text": "淘汰"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 579,
+            "right": 657,
+            "width": 78,
+            "text": "恢复重新观察"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 662,
+            "right": 750,
+            "width": 88,
+            "text": "优选跨版本保留"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 755,
+            "right": 833,
+            "width": 78,
+            "text": "优选结果新增"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 838,
+            "right": 916,
+            "width": 78,
+            "text": "优选结果移出"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 921,
+            "right": 1019,
+            "width": 98,
+            "text": "最终优选版本变化"
+          },
+          {
+            "tag": "button",
+            "cls": "",
+            "left": 1024,
+            "right": 1122,
+            "width": 98,
+            "text": "订阅发布版本变化"
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 7,
+            "cols": 0
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 7,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 63,
+        "smallButtons": [
+          {
+            "text": "全部类型",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "进入观察",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "观察晋级候选",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "候选晋级优选",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "替换优选",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "被新节点替换",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "降级观察",
+            "h": 25,
+            "w": 58
+          },
+          {
+            "text": "淘汰",
+            "h": 25,
+            "w": 38
+          },
+          {
+            "text": "恢复重新观察",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "优选跨版本保留",
+            "h": 25,
+            "w": 88
+          },
+          {
+            "text": "优选结果新增",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "优选结果移出",
+            "h": 25,
+            "w": 78
+          },
+          {
+            "text": "最终优选版本变化",
+            "h": 25,
+            "w": 98
+          },
+          {
+            "text": "订阅发布版本变化",
+            "h": 25,
+            "w": 98
+          },
+          {
+            "text": "节点详情 →",
+            "h": 15,
+            "w": 60
+          }
+        ],
+        "tableCellFontSizes": [
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "h1": [
+          "决策历史",
+          "决策历史"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 3952
+      }
+    },
+    {
+      "slug": "04-node-detail",
+      "route": "/node/1",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/04-node-detail/04-node-detail-mobile-full.jpg",
+      "segments": [
+        "mobile/04-node-detail/04-node-detail-mobile-top.jpg",
+        "mobile/04-node-detail/04-node-detail-mobile-mid.jpg",
+        "mobile/04-node-detail/04-node-detail-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 3652,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 21,
+        "smallButtons": [
+          {
+            "text": "← 数据总览",
+            "h": 16,
+            "w": 58
+          },
+          {
+            "text": "决策历史 →",
+            "h": 16,
+            "w": 58
+          },
+          {
+            "text": "完整历史 →",
+            "h": 17,
+            "w": 65
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "节点详情",
+          "优选节点·香港-01"
+        ],
+        "h2": [
+          "六类竞争状态",
+          "基础健康检测",
+          "五类业务检测",
+          "最近七天质量",
+          "下载测速",
+          "最终优选与订阅",
+          "该节点相关决策",
+          "P1 节点事件"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 2145
+      }
+    },
+    {
+      "slug": "05-airports",
+      "route": "/airports",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/05-airports/05-airports-mobile-full.jpg",
+      "segments": [
+        "mobile/05-airports/05-airports-mobile-top.jpg",
+        "mobile/05-airports/05-airports-mobile-mid.jpg",
+        "mobile/05-airports/05-airports-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 914,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 35,
+        "smallButtons": [
+          {
+            "text": "拉取",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "过滤",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "历史",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "拉取",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "过滤",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "历史",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "拉取",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "过滤",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "历史",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "机场接入"
+        ],
+        "h2": [
+          "机场管理"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 286
+      }
+    },
+    {
+      "slug": "06-nodes",
+      "route": "/nodes",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/06-nodes/06-nodes-mobile-full.jpg",
+      "segments": [
+        "mobile/06-nodes/06-nodes-mobile-top.jpg",
+        "mobile/06-nodes/06-nodes-mobile-mid.jpg",
+        "mobile/06-nodes/06-nodes-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 3445,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 21,
+        "smallButtons": [],
+        "tableCellFontSizes": [],
+        "h1": [
+          "节点池"
+        ],
+        "h2": [
+          "缓存池"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 1863
+      }
+    },
+    {
+      "slug": "07-nodepool",
+      "route": "/nodepool",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/07-nodepool/07-nodepool-mobile-full.jpg",
+      "segments": [
+        "mobile/07-nodepool/07-nodepool-mobile-top.jpg",
+        "mobile/07-nodepool/07-nodepool-mobile-mid.jpg",
+        "mobile/07-nodepool/07-nodepool-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 2904,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 8
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 12,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 21,
+        "smallButtons": [],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "12px",
+          "12px"
+        ],
+        "h1": [
+          "三层节点池"
+        ],
+        "h2": [
+          "三层节点池"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 1372
+      }
+    },
+    {
+      "slug": "08-health",
+      "route": "/health",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/08-health/08-health-mobile-full.jpg",
+      "segments": [
+        "mobile/08-health/08-health-mobile-top.jpg",
+        "mobile/08-health/08-health-mobile-mid.jpg",
+        "mobile/08-health/08-health-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 2871,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 9
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 11,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 44,
+        "smallButtons": [
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "测试",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测试",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "立即检测",
+            "h": 18,
+            "w": 54
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "12px"
+        ],
+        "h1": [
+          "基础健康"
+        ],
+        "h2": [
+          "基础健康检测"
+        ],
+        "emptyHints": 1,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 1565
+      }
+    },
+    {
+      "slug": "09-business",
+      "route": "/business",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/09-business/09-business-mobile-full.jpg",
+      "segments": [
+        "mobile/09-business/09-business-mobile-top.jpg",
+        "mobile/09-business/09-business-mobile-mid.jpg",
+        "mobile/09-business/09-business-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 5629,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 9
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 11,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 47,
+        "smallButtons": [
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 14,
+            "w": 30
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "检测五项",
+            "h": 18,
+            "w": 54
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "12px"
+        ],
+        "h1": [
+          "业务专项检测"
+        ],
+        "h2": [
+          "业务专项检测"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 3144
+      }
+    },
+    {
+      "slug": "10-quality",
+      "route": "/quality",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/10-quality/10-quality-mobile-full.jpg",
+      "segments": [
+        "mobile/10-quality/10-quality-mobile-top.jpg",
+        "mobile/10-quality/10-quality-mobile-mid.jpg",
+        "mobile/10-quality/10-quality-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 3701,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 10
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 12,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 56,
+        "smallButtons": [
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "测速",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "重测",
+            "h": 18,
+            "w": 30
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px"
+        ],
+        "h1": [
+          "质量评价与下载速度"
+        ],
+        "h2": [
+          "质量评价与下载速度"
+        ],
+        "emptyHints": 2,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 2401
+      }
+    },
+    {
+      "slug": "11-competition",
+      "route": "/competition",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/11-competition/11-competition-mobile-full.jpg",
+      "segments": [
+        "mobile/11-competition/11-competition-mobile-top.jpg",
+        "mobile/11-competition/11-competition-mobile-mid.jpg",
+        "mobile/11-competition/11-competition-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 3398,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 9
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 12,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 35,
+        "smallButtons": [
+          {
+            "text": "打开设置中心",
+            "h": 16,
+            "w": 66
+          },
+          {
+            "text": "",
+            "h": 24,
+            "w": 24
+          },
+          {
+            "text": "",
+            "h": 24,
+            "w": 24
+          }
+        ],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "12px"
+        ],
+        "h1": [
+          "智能节点竞争"
+        ],
+        "h2": [
+          "智能节点竞争"
+        ],
+        "emptyHints": 2,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 2033
+      }
+    },
+    {
+      "slug": "12-final",
+      "route": "/final",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/12-final/12-final-mobile-full.jpg",
+      "segments": [
+        "mobile/12-final/12-final-mobile-top.jpg",
+        "mobile/12-final/12-final-mobile-mid.jpg",
+        "mobile/12-final/12-final-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 3268,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 4,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 7
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 2,
+            "cols": 0
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 8
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 1,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 34,
+        "smallButtons": [],
+        "tableCellFontSizes": [
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "10.8px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "h1": [
+          "最终优选结果"
+        ],
+        "h2": [
+          "最终优选结果"
+        ],
+        "emptyHints": 1,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 1601
+      }
+    },
+    {
+      "slug": "13-final-filter",
+      "route": "/final-filter",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/13-final-filter/13-final-filter-mobile-full.jpg",
+      "segments": [
+        "mobile/13-final-filter/13-final-filter-mobile-top.jpg",
+        "mobile/13-final-filter/13-final-filter-mobile-mid.jpg",
+        "mobile/13-final-filter/13-final-filter-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 2493,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 52,
+        "smallButtons": [
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "命中明细",
+            "h": 18,
+            "w": 54
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "最终关键词过滤"
+        ],
+        "h2": [],
+        "emptyHints": 2,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 1730
+      }
+    },
+    {
+      "slug": "14-unified-subscription",
+      "route": "/unified-subscription",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/14-unified-subscription/14-unified-subscription-mobile-full.jpg",
+      "segments": [
+        "mobile/14-unified-subscription/14-unified-subscription-mobile-top.jpg",
+        "mobile/14-unified-subscription/14-unified-subscription-mobile-mid.jpg",
+        "mobile/14-unified-subscription/14-unified-subscription-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 3143,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 27,
+        "smallButtons": [
+          {
+            "text": "Clash / Mihomo",
+            "h": 27,
+            "w": 102
+          },
+          {
+            "text": "sing-box",
+            "h": 27,
+            "w": 71
+          },
+          {
+            "text": "通用 Base64",
+            "h": 27,
+            "w": 90
+          },
+          {
+            "text": "Loon",
+            "h": 23,
+            "w": 55
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "统一订阅生成"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 2887
+      }
+    },
+    {
+      "slug": "15-subscription-release",
+      "route": "/subscription-release",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/15-subscription-release/15-subscription-release-mobile-full.jpg",
+      "segments": [
+        "mobile/15-subscription-release/15-subscription-release-mobile-top.jpg",
+        "mobile/15-subscription-release/15-subscription-release-mobile-mid.jpg",
+        "mobile/15-subscription-release/15-subscription-release-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 2611,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 20,
+        "smallButtons": [],
+        "tableCellFontSizes": [],
+        "h1": [
+          "订阅发布版本"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 1829
+      }
+    },
+    {
+      "slug": "16-subscription-access",
+      "route": "/subscription-access",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/16-subscription-access/16-subscription-access-mobile-full.jpg",
+      "segments": [
+        "mobile/16-subscription-access/16-subscription-access-mobile-top.jpg",
+        "mobile/16-subscription-access/16-subscription-access-mobile-mid.jpg",
+        "mobile/16-subscription-access/16-subscription-access-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 3375,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 35,
+        "smallButtons": [],
+        "tableCellFontSizes": [],
+        "h1": [
+          "客户端订阅获取"
+        ],
+        "h2": [],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 2697
+      }
+    },
+    {
+      "slug": "17-groups",
+      "route": "/groups",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/17-groups/17-groups-mobile-full.jpg",
+      "segments": [
+        "mobile/17-groups/17-groups-mobile-top.jpg",
+        "mobile/17-groups/17-groups-mobile-mid.jpg",
+        "mobile/17-groups/17-groups-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 933,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 0,
+        "tables": [],
+        "buttonCount": 26,
+        "smallButtons": [
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "编辑",
+            "h": 18,
+            "w": 30
+          },
+          {
+            "text": "删除",
+            "h": 18,
+            "w": 30
+          }
+        ],
+        "tableCellFontSizes": [],
+        "h1": [
+          "检测标签"
+        ],
+        "h2": [
+          "节点标签"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 390
+      }
+    },
+    {
+      "slug": "18-settings-center",
+      "route": "/settings-center",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/18-settings-center/18-settings-center-mobile-full.jpg",
+      "segments": [
+        "mobile/18-settings-center/18-settings-center-mobile-top.jpg",
+        "mobile/18-settings-center/18-settings-center-mobile-mid.jpg",
+        "mobile/18-settings-center/18-settings-center-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 24504,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 2,
+        "tables": [
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 0,
+            "cols": 8
+          },
+          {
+            "width": 0,
+            "right": 0,
+            "rows": 60,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 40,
+        "smallButtons": [
+          {
+            "text": "机场接入\n机场记录与关键词",
+            "h": 27,
+            "w": 125
+          },
+          {
+            "text": "基础健康\nP2 目标记录与只读参数",
+            "h": 27,
+            "w": 145
+          },
+          {
+            "text": "检测标签\nP1 节点标签",
+            "h": 27,
+            "w": 105
+          },
+          {
+            "text": "业务专项\nP3 目标记录与只读参数",
+            "h": 27,
+            "w": 145
+          },
+          {
+            "text": "质量评价\nP4 机场排除、测速动作与只读参数",
+            "h": 27,
+            "w": 185
+          },
+          {
+            "text": "智能竞争\nP5 运行与只读参数",
+            "h": 27,
+            "w": 129
+          },
+          {
+            "text": "最终过滤\nP6.2.1 规则",
+            "h": 27,
+            "w": 102
+          },
+          {
+            "text": "统一订阅\nP6.2.2 生成与只读名称",
+            "h": 27,
+            "w": 142
+          },
+          {
+            "text": "订阅发布\nP6.3.1 版本",
+            "h": 27,
+            "w": 102
+          },
+          {
+            "text": "订阅访问\nP6.3.2 Token",
+            "h": 27,
+            "w": 108
+          },
+          {
+            "text": "系统维护\n运行信息、备份与密码（只读/维护）",
+            "h": 27,
+            "w": 191
+          },
+          {
+            "text": "清空筛选",
+            "h": 13,
+            "w": 44
+          }
+        ],
+        "tableCellFontSizes": [
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px",
+          "9.5px"
+        ],
+        "h1": [
+          "设置中心",
+          "配置管理"
+        ],
+        "h2": [
+          "八个模块",
+          "配置权威与生效链路",
+          "配置注册信息"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 16773
+      }
+    },
+    {
+      "slug": "19-settings",
+      "route": "/settings",
+      "viewport": "mobile",
+      "state": "normal-demo",
+      "full": "mobile/19-settings/19-settings-mobile-full.jpg",
+      "segments": [
+        "mobile/19-settings/19-settings-mobile-top.jpg",
+        "mobile/19-settings/19-settings-mobile-mid.jpg",
+        "mobile/19-settings/19-settings-mobile-bottom.jpg"
+      ],
+      "metrics": {
+        "viewport": {
+          "w": 390,
+          "h": 844
+        },
+        "doc": {
+          "scrollWidth": 390,
+          "scrollHeight": 1691,
+          "bodyWidth": 390
+        },
+        "horizontalOverflow": false,
+        "overflowElements": [
+          {
+            "tag": "button",
+            "cls": "np-mrail-link active",
+            "left": 391,
+            "right": 412,
+            "width": 21,
+            "text": ""
+          },
+          {
+            "tag": "i",
+            "cls": "el-icon",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "svg",
+            "cls": "[object SVGAnimatedString]",
+            "left": 395,
+            "right": 409,
+            "width": 14,
+            "text": ""
+          },
+          {
+            "tag": "path",
+            "cls": "[object SVGAnimatedString]",
+            "left": 396,
+            "right": 407,
+            "width": 12,
+            "text": ""
+          }
+        ],
+        "tableCount": 1,
+        "tables": [
+          {
+            "width": 316,
+            "right": 353,
+            "rows": 7,
+            "cols": 0
+          }
+        ],
+        "buttonCount": 23,
+        "smallButtons": [],
+        "tableCellFontSizes": [
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px",
+          "12px"
+        ],
+        "h1": [
+          "系统维护"
+        ],
+        "h2": [
+          "系统维护"
+        ],
+        "emptyHints": 0,
+        "bodyFont": "16px",
+        "pageBg": "rgba(0, 0, 0, 0)",
+        "mainWidth": 366,
+        "visibleTextLength": 596
+      }
+    }
+  ],
+  "extras": [
+    {
+      "name": "05-airports-add-dialog",
+      "file": "desktop/extras/05-airports-add-dialog.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "06-nodes-detail-drawer",
+      "file": "desktop/extras/06-nodes-detail-drawer.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "08-health-add-target",
+      "file": "desktop/extras/08-health-add-target.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "10-quality-detail-drawer",
+      "file": "desktop/extras/10-quality-detail-drawer.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "11-competition-detail-drawer",
+      "file": "desktop/extras/11-competition-detail-drawer.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "12-final-version-detail",
+      "file": "desktop/extras/12-final-version-detail.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "13-final-filter-add-rule",
+      "file": "desktop/extras/13-final-filter-add-rule.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "16-subscription-access-create-token",
+      "file": "desktop/extras/16-subscription-access-create-token.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-runtime",
+      "file": "desktop/extras/18-settings-module-runtime.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-health",
+      "file": "desktop/extras/18-settings-module-health.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-business",
+      "file": "desktop/extras/18-settings-module-business.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-quality",
+      "file": "desktop/extras/18-settings-module-quality.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-competition",
+      "file": "desktop/extras/18-settings-module-competition.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-delivery",
+      "file": "desktop/extras/18-settings-module-delivery.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-release",
+      "file": "desktop/extras/18-settings-module-release.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-diagnostics",
+      "file": "desktop/extras/18-settings-module-diagnostics.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "19-settings-backup-card",
+      "file": "desktop/extras/19-settings-backup-card.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "16-subscription-access-create-token",
+      "file": "mobile/extras/16-subscription-access-create-token.jpg",
+      "state": "interactive"
+    },
+    {
+      "name": "18-settings-module-health",
+      "file": "mobile/extras/18-settings-module-health.jpg",
+      "state": "interactive"
+    }
+  ]
+}
