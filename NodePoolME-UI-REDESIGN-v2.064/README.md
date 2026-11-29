@@ -126,9 +126,9 @@
 
 | 项目 | 结果 |
 |---|---|
-| 前端构建 `npm run build` | 通过，最终构建约 16.5s |
+| 前端构建 `npm run build` | 通过，最终构建 16.52s |
 | 前端 `npm run test:node-events` | 4/4 通过 |
-| 后端 `python3 -m pytest -q` | 595 passed，1 skipped，93.78s |
+| 后端 `python3 -m pytest -q` | 595 passed，1 skipped，94.18s |
 | 桌面 1440×1000 | 18 个登录后页面，`scrollWidth = 1440`，0 横向溢出，每页 1 个 H1 |
 | 手机 390×844 | 18 个页面，`scrollWidth = 390`，0 横向溢出，每页 1 个 H1 |
 | 导航 | 菜单按钮 44×44；抽屉项 347×48；抽屉当前项选中 |
@@ -142,6 +142,23 @@
 以下均未改变：P1 三层节点池与状态流转、P2 基础健康规则、P3 五类业务专项、P4 七天质量和测速、P5 智能竞争、P6.1 快照、P6.2.1 关键词过滤、P6.2.2 四格式统一订阅、P6.3.1 发布版本、P6.3.2 Token 与访问控制、设置中心配置权威和生效规则、节点详情真实证据。
 
 代码层面只修改前端视图、`App.vue`、`ui.css`、前端版本号和后端版本常量；未修改数据库结构、API 契约、评分算法、竞争机制、订阅正文和鉴权。
+
+## Git 与发布
+
+| 项目 | 值 |
+|---|---|
+| 提交 | `6014581`（`feat(ui): v2.064 全站 UI/UX 统一改造`） |
+| Tag | `v2.064` |
+| Release | [NodePoolME v2.064](https://github.com/laoXuHome/NodePoolME/releases/tag/v2.064) |
+| amd64 离线包 | `nodepoolme-v2.064-offline-amd64.tar.gz`（88,783,336 bytes，约 84.7 MB） |
+| SHA256 | `8e458a5a494902e0a2bddf00429a5fb32e1da9a6d03728a78bc40c4481235909` |
+| CI | [46241077451](https://github.com/laoXuHome/NodePoolME/actions/runs/46241077451)：test 47s、smoke 50s、build 1m15s，全部成功 |
+
+升级命令：
+
+```bash
+sudo npup v2.064
+```
 
 ## 交付物
 
