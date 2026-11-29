@@ -1,0 +1,1470 @@
+{
+  "dashboard": {
+    "clip": [
+      {
+        "tag": "em",
+        "cls": "",
+        "text": "P6.1 生成版本 P6.1-AUDIT-01；触发：schedule",
+        "sw": 214,
+        "cw": 200,
+        "x": 147,
+        "w": 200
+      },
+      {
+        "tag": "em",
+        "cls": "",
+        "text": "P6.1 版本 P6.1-AUDIT-01 快照：GitHub 未入选→优选",
+        "sw": 241,
+        "cw": 226,
+        "x": 121,
+        "w": 226
+      },
+      {
+        "tag": "em",
+        "cls": "",
+        "text": "P6.1 版本 P6.1-AUDIT-01 快照：国外综合 未入选→优选",
+        "sw": 250,
+        "cw": 227,
+        "x": 120,
+        "w": 227
+      },
+      {
+        "tag": "em",
+        "cls": "",
+        "text": "P6.1 版本 P6.1-AUDIT-01 快照：GPT 未入选→优选",
+        "sw": 230,
+        "cw": 224,
+        "x": 123,
+        "w": 224
+      },
+      {
+        "tag": "em",
+        "cls": "",
+        "text": "P6.1 版本 P6.1-AUDIT-01 快照：YouTube 未入选→优选",
+        "sw": 249,
+        "cw": 227,
+        "x": 120,
+        "w": 227
+      },
+      {
+        "tag": "em",
+        "cls": "",
+        "text": "P6.1 版本 P6.1-AUDIT-01 快照：标准综合 未入选→优选",
+        "sw": 250,
+        "cw": 227,
+        "x": 120,
+        "w": 227
+      },
+      {
+        "tag": "em",
+        "cls": "",
+        "text": "P6.1 版本 P6.1-AUDIT-01 快照：GPT 未入选→优选",
+        "sw": 230,
+        "cw": 224,
+        "x": 123,
+        "w": 224
+      }
+    ],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 5407
+  },
+  "history": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 5409
+  },
+  "node": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 3652
+  },
+  "airports": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 914
+  },
+  "nodes": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 3445
+  },
+  "nodepool": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 2904
+  },
+  "health": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 2871
+  },
+  "business": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 5629
+  },
+  "quality": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 3701
+  },
+  "competition": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 3398
+  },
+  "final": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 3268
+  },
+  "final-filter": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 2493
+  },
+  "unified": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link active"
+      }
+    ],
+    "h": 3143
+  },
+  "release": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 2611
+  },
+  "access": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 3375
+  },
+  "groups": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 933
+  },
+  "settings-center": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 24504
+  },
+  "settings": {
+    "clip": [],
+    "tiny": [
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      },
+      {
+        "text": "",
+        "w": 21,
+        "h": 38,
+        "cls": "np-mrail-link"
+      }
+    ],
+    "h": 1691
+  }
+}
