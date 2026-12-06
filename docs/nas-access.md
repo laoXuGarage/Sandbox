@@ -4,63 +4,57 @@
 
 ## 一句话结论
 
-`ssh nas` 即可免密登录 NAS（用户 test，192.168.33.3）。**不要向用户索要密码**；密钥不通时按下方「新环境接入」流程处理。
+已授权环境直接 `ssh nas` 免密登录（用户 test，192.168.33.3）。**不要向用户索要密码**；新环境走 ai-auth 弹窗审批，全程不需要用户敲命令。
 
-## 已就绪的配置（2026-12-06）
+## 一、已就绪的配置（2026-12-06）
 
 | 项目 | 内容 |
 | --- | --- |
 | 登录方式 | SSH 公钥（ed25519，无口令），私钥在本机 `~/.ssh/nas_ai` |
-| SSH 别名 | `Host nas`，配置在 `~/.ssh/config`（也可 `ssh 192.168.33.3 -i ~/.ssh/nas_ai`） |
-| 公钥指纹 | `SHA256:` + `ssh-keygen -lf ~/.ssh/nas_ai.pub` 查看 |
+| SSH 别名 | `Host nas`，配置在 `~/.ssh/config` |
 | NAS 侧 | 公钥写入 `/home/test/.ssh/authorized_keys`，前缀 `restrict`（禁端口转发、禁 agent 转发，仅允许执行命令与传输文件） |
 | sudo 免密 | `/etc/sudoers.d/90-ai-nas` 白名单：`cp / tee / mkdir / chown / docker / systemctl`；其它命令仍需密码 |
 | 回滚 | 删 `/etc/sudoers.d/90-ai-nas` 恢复 sudo 要密码；删 authorized_keys 中对应行取消密钥 |
 
-## 新环境接入（AI 自行完成，只在最后一步找用户点头）
+## 二、ai-auth 审批服务（新环境接入用）
 
-1. 生成密钥（无口令）：
+容器 `ai-auth`，端口 **11090**，compose 在 `/vol1/1000/docker/compose/ai-auth/`，数据在 `data/`（sqlite + config.json）。
 
-```bash
-mkdir -p ~/.ssh && chmod 700 ~/.ssh
-[ -f ~/.ssh/nas_ai ] || ssh-keygen -t ed25519 -N "" -f ~/.ssh/nas_ai -C "$(hostname)-ai" -q
-cat ~/.ssh/nas_ai.pub
-```
+流程：AI 生成密钥 → POST 公钥到 `http://192.168.33.3:11090/api/request`（请求头 `X-Auth: <api_secret>`）→ 飞书收到带「允许接入 / 拒绝」按钮的卡片 → 用户点一下 → 公钥自动写入 authorized_keys（自动加 `restrict`）→ 该环境永久免密。
 
-2. 把公钥交给用户批准。用户可在任一已授权机器（如 Mac 终端）执行：
+安全设计：
 
-```bash
-ssh nas "echo 'restrict <粘贴公钥>' >> /home/test/.ssh/authorized_keys"
-```
+- 只收公钥，不执行任何传入内容；只认 `ssh-ed25519 / ssh-rsa / ecdsa-sha2-nistp256` 前缀
+- 一次性 token：HMAC-SHA256 签名、10 分钟过期、点一次失效、绑定该条记录
+- 留痕：指纹、时间、来源 IP、批准渠道写 sqlite（`req` / `log` 表）
+- 明文私钥绝不进共享库（Notion / GitHub / 记忆通通不写）
 
-3. 写入本机别名并验证：
+接口：
 
 ```bash
-cat >> ~/.ssh/config <<'EOF'
-Host nas
-    HostName 192.168.33.3
-    User test
-    IdentityFile ~/.ssh/nas_ai
-    IdentitiesOnly yes
-    StrictHostKeyChecking no
-EOF
-chmod 600 ~/.ssh/config
-ssh -o BatchMode=yes nas "echo OK"
+# 申请（返回 approve_url）
+curl -X POST http://192.168.33.3:11090/api/request \
+  -H "X-Auth: <api_secret>" -H 'Content-Type: application/json' \
+  -d '{"name":"<环境名>","key":"<公钥>"}'
+
+# 改配置（webhook / 加签 secret / base_url / ttl）
+curl -X POST http://192.168.33.3:11090/api/config \
+  -H "X-Auth: <api_secret>" -H 'Content-Type: application/json' \
+  -d '{"feishu_secret":"<加签密钥>"}'
 ```
 
-## 硬性规则
+飞书机器人注意：**安全设置必须选「签名校验」，不能选「自定义关键词」**——关键词校验只作用于纯文本消息，消息卡片会因为拿不到关键词返回 `19024 Key Words Not Found`。
 
-- 私钥**不得**写入任何共享位置：Notion、GitHub、聊天记忆、群消息。每人每机一把，丢失或重建就重新生成并授权一次。
-- 不要为了图省事把 `id_rsa`/`nas_ai` 内容贴进对话。
-- 明文密码不再作为凭据流转；如确需绕过白名单，请用户本人操作，而不是索取密码。
-- 批量部署仍按要求走：本地改文件 → `scp` 到 `/tmp/<新名>` → `sudo cp` 覆盖目标 → 另存 backup → 回读校验版本号。
+## 三、免密后如何部署
 
-## 环境差异备忘
+本地改文件 → `scp` 到 `/tmp/<新名>` → `sudo cp` 覆盖目标 → 另存 backup → 回读校验版本号。批量部署按此固定套路，不直接改容器内文件。
 
-- 豆包 Docker 节点：已具备密钥，可直接 `ssh nas`；容器重建后私钥丢失，按「新环境接入」重新走一次。
-- 云主机：公网，不可达 192.168.33.x，配了也没用。
-- 局域网其他机器（AI-Debian 192.168.33.2 等）：当前不通，恢复后按同样流程接入。
+## 四、环境差异
 
-## 私有服务的账号（非 SSH，仍由用户保存）
+- 豆包 Docker 节点：已有密钥，可直接 `ssh nas`；容器重建后私钥丢失，重新走 ai-auth 审批。
+- 云主机：公网，不可达 192.168.33.x。
+- 局域网其他机器（AI-Debian 192.168.33.2 等）：当前不通，恢复后走同样审批流程。
 
-Lucky、Sun-Panel 等 Web 后台账号属于应用层，不由本规范管理；需要时向用户确认，不要写入共享记忆。
+## 五、应用层账号
+
+Lucky、Sun-Panel、NodePool 等 Web 后台账号属应用层，不由本规范管理；需要时向用户确认，不写入共享记忆。
