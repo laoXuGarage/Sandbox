@@ -1,0 +1,1 @@
+占位：NestBoard 单文件导航页（v5.14.1，含 matchMedia 兜底）。该文件与 NAS 线上 11010 部署一致，源码见 NestBoard 私有仓库；此处仅作部署留痕。
